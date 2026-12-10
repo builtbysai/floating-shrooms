@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>Jellyfish Study</title>
+  <style>
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+    body { background: radial-gradient(ellipse at 56% 38%, #191814, #141311 83%); }
+    canvas { display: block; width: 100%; height: 100%; }
+    #status {
+      position: fixed; inset: 50% 1rem auto; margin: 0; text-align: center;
+      color: #e1d8bd; font: 1rem/1.5 system-ui, sans-serif;
+    }
+  </style>
+  <script defer src="study.js"></script>
+</head>
+<body>
+  <canvas id="water" role="img" aria-label="Translucent ivory jellyfish drift and pulse in dark water."></canvas>
+  <p id="status" role="status" hidden></p>
+  <noscript><p id="status">Enable JavaScript to view the jellyfish study.</p></noscript>
+</body>
+</html>
